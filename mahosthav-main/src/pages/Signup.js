@@ -229,20 +229,21 @@ function Signup() {
                 name="collegeName"
                 value={formData.collegeName}
                 onChange={handleChange}
-                className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white"
+                className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white text-gray-800"
+                style={{ color: '#1f2937' }}
                 required
               >
-                <option value="">Select your college...</option>
+                <option value="" style={{ color: '#6b7280' }}>Select your college...</option>
                 {loadingColleges ? (
-                  <option disabled>Loading colleges...</option>
+                  <option disabled style={{ color: '#6b7280' }}>Loading colleges...</option>
                 ) : (
                   colleges.map((college, index) => (
-                    <option key={index} value={college.college}>
+                    <option key={index} value={college.college} style={{ color: '#1f2937' }}>
                       {college.college}
                     </option>
                   ))
                 )}
-                <option value="Others">Others (Type your college name)</option>
+                <option value="Others" style={{ color: '#1f2937' }}>Others (Type your college name)</option>
               </select>
             </motion.div>
 
@@ -328,12 +329,13 @@ function Signup() {
                   name="gender"
                   value={formData.gender}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white"
+                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white text-gray-800"
+                  style={{ color: '#1f2937' }}
                   required
                 >
-                  <option value="Female">Female</option>
-                  <option value="Male">Male</option>
-                  <option value="Others">Others</option>
+                  <option value="Female" style={{ color: '#1f2937' }}>Female</option>
+                  <option value="Male" style={{ color: '#1f2937' }}>Male</option>
+                  <option value="Others" style={{ color: '#1f2937' }}>Others</option>
                 </select>
               </motion.div>
 

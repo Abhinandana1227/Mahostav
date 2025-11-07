@@ -512,6 +512,77 @@ export const eventsDetailedData = {
       coordinator: 'Raghu Rai'
     }
   }
+  ,
+  'kabaddi-tournament': {
+    id: 17,
+    title: 'Kabaddi Tournament',
+    shortDesc: 'Traditional kabaddi with team strategy and strength',
+    fullDesc: 'A classic kabaddi tournament bringing agility and teamwork to the field.',
+    icon: '🤼',
+    gradient: 'from-red-400 to-yellow-600',
+    category: 'Sports',
+    rules: [
+      'Standard kabaddi rules',
+      '7 players per side',
+      'Timed raids and revival rules',
+      'Knockout & league format'
+    ],
+    prizes: { first: '₹30,000', second: '₹15,000', third: '₹7,000' },
+    schedule: { registrationDeadline: 'January 5, 2026', eventDates: 'February 5-7, 2026', venue: 'Main Sports Ground', timing: '9:00 AM - 6:00 PM' },
+    contact: { email: 'kabaddi@mahotsav.com', phone: '+91 98765 43226', coordinator: 'Pawan Kumar' }
+  },
+  'yoga-challenge': {
+    id: 18,
+    title: 'Yoga & Wellness Challenge',
+    shortDesc: 'Individual and group yoga sessions focusing on wellness',
+    fullDesc: 'A calm, focused event celebrating yoga, health, and mindfulness.',
+    icon: '🧘',
+    gradient: 'from-green-400 to-teal-600',
+    category: 'Sports',
+    rules: ['Solo & team events', 'Timed asana sequences', 'Beginner and advanced categories'],
+    prizes: { first: '₹15,000', second: '₹8,000', third: '₹4,000' },
+    schedule: { registrationDeadline: 'January 10, 2026', eventDates: 'February 8, 2026', venue: 'Wellness Lawn', timing: '6:00 AM - 9:00 AM' },
+    contact: { email: 'yoga@mahotsav.com', phone: '+91 98765 43227', coordinator: 'Ritika Desai' }
+  },
+  'classical-vocal': {
+    id: 19,
+    title: 'Classical Vocal Recital',
+    shortDesc: 'Classical and semi-classical vocal performances',
+    fullDesc: 'A showcase for classical vocalists across traditions to perform and be judged.',
+    icon: '🎼',
+    gradient: 'from-indigo-400 to-purple-600',
+    category: 'Cultural',
+    rules: ['Solo performances', 'Duration 6-8 minutes', 'Accompaniment allowed'],
+    prizes: { first: '₹25,000', second: '₹12,000', third: '₹6,000' },
+    schedule: { registrationDeadline: 'January 12, 2026', eventDates: 'February 10-11, 2026', venue: 'Music Hall', timing: '5:00 PM - 10:00 PM' },
+    contact: { email: 'classical@mahotsav.com', phone: '+91 98765 43228', coordinator: 'Pandit Ravi' }
+  },
+  'street-dance-battle': {
+    id: 20,
+    title: 'Street Dance Battle',
+    shortDesc: 'High-energy street dance battles and crews',
+    fullDesc: 'Bring your crew and battle it out in street styles—popping, locking, breaking and more.',
+    icon: '🕺',
+    gradient: 'from-pink-400 to-fuchsia-600',
+    category: 'Cultural',
+    rules: ['Crew battles allowed', '3 vs 3 format', 'Rounds of freestyle battles'],
+    prizes: { first: '₹28,000', second: '₹14,000', third: '₹6,000' },
+    schedule: { registrationDeadline: 'January 15, 2026', eventDates: 'February 12-13, 2026', venue: 'Open Plaza', timing: '6:00 PM - 11:00 PM' },
+    contact: { email: 'streetdance@mahotsav.com', phone: '+91 98765 43229', coordinator: 'Rohan Kapoor' }
+  },
+  'ultimate-frisbee': {
+    id: 21,
+    title: 'Ultimate Frisbee',
+    shortDesc: 'Fast paced non-contact team frisbee sport',
+    fullDesc: 'Teams compete in strategic, fast-moving ultimate frisbee matches.',
+    icon: '🥏',
+    gradient: 'from-cyan-400 to-blue-600',
+    category: 'Sports',
+    rules: ['7 players per side', 'Non-contact rules', 'Timed halves'],
+    prizes: { first: '₹20,000', second: '₹10,000', third: '₹5,000' },
+    schedule: { registrationDeadline: 'January 18, 2026', eventDates: 'February 15-16, 2026', venue: 'Sports Field', timing: '8:00 AM - 6:00 PM' },
+    contact: { email: 'frisbee@mahotsav.com', phone: '+91 98765 43230', coordinator: 'Maya Rao' }
+  }
 };
 
 // Helper function to convert title to slug

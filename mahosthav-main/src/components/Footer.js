@@ -43,8 +43,7 @@ function Footer() {
               {[
                 { to: '/home', label: 'Home' },
                 { to: '/events', label: 'Events' },
-                { to: '/registration', label: 'Registration' },
-                { to: '/admin/login', label: 'Admin Panel' }
+                { to: '/registration', label: 'Registration' }
               ].map((link) => (
                 <li key={link.to}>
                   <Link
