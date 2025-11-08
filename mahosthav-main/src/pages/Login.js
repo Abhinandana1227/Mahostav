@@ -135,7 +135,7 @@ function Login() {
                     value={mhId}
                     onChange={(e) => setMhId(e.target.value)}
                     type="text"
-                    placeholder="Enter your MH-ID"
+                    placeholder="Enter your MHID (e.g., MH26000001)"
                     className="w-full px-4 py-3 border-2 border-pink-300/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500 focus:border-transparent transition-all duration-300 hover:border-pink-400 bg-white/10 text-white placeholder-gray-300"
                     required
                   />

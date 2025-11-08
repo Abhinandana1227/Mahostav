@@ -109,12 +109,6 @@ function Home() {
               >
                 Register
               </Link>
-              <Link
-                to="/team-registration"
-                className="px-4 md:px-6 py-2 bg-gradient-to-r from-purple-500 to-purple-700 text-white font-semibold rounded-full hover:from-purple-600 hover:to-purple-800 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl text-sm md:text-base"
-              >
-                Team Registration
-              </Link>
             </div>
           </div>
         </div>

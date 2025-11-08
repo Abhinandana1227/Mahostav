@@ -103,11 +103,11 @@ function TeamRegistration() {
 
     const emptyIds = formData.memberIds.filter(id => !id.trim());
     if (emptyIds.length > 0) {
-      alert('Please fill in all member MH-IDs');
+      alert('Please fill in all member MHIDs');
       return;
     }
 
-    // Generate team MH-ID
+    // Generate team MHID
     const teamId = generateTeamMHID();
     setGeneratedTeamId(teamId);
     setIsSubmitted(true);
@@ -223,14 +223,14 @@ function TeamRegistration() {
                 </h2>
                 <div className="bg-white/20 backdrop-blur-lg p-6 rounded-xl mb-4">
                   <p className="text-white text-center text-lg mb-2">
-                    Your Team MH-ID:
+                    Your Team MHID:
                   </p>
                   <p className="text-3xl font-bold text-bright-yellow-400 text-center tracking-wider">
                     {generatedTeamId}
                   </p>
                 </div>
                 <p className="text-white text-center text-lg mb-6">
-                  Thank you! A unique MH-ID for your team has been sent to your team leader's email:
+                  Thank you! A unique MHID for your team has been sent to your team leader's email:
                   <br />
                   <span className="font-semibold text-bright-yellow-400">{formData.teamLeaderEmail}</span>
                 </p>
@@ -420,10 +420,10 @@ function TeamRegistration() {
                       >
                         <h3 className="text-xl font-bold text-white flex items-center space-x-2 mt-8">
                           <Hash className="text-bright-yellow-400" size={24} />
-                          <span>Team Members MH-IDs</span>
+                          <span>Team Members MHIDs</span>
                         </h3>
                         <p className="text-gray-100 text-base font-medium">
-                          Enter the MH-ID for each team member ({currentEventConfig.members} members required)
+                          Enter the MHID for each team member ({currentEventConfig.members} members required)
                         </p>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -435,13 +435,13 @@ function TeamRegistration() {
                               transition={{ delay: 0.5 + index * 0.05 }}
                             >
                               <label className="block text-white mb-2 text-sm font-bold">
-                                Member {index + 1} MH-ID *
+                                Member {index + 1} MHID *
                               </label>
                               <input
                                 type="text"
                                 value={id}
                                 onChange={(e) => handleMemberIdChange(index, e.target.value)}
-                                placeholder={`MH-${String(index + 1).padStart(6, '0')}`}
+                                placeholder={`MH26${String(index + 1).padStart(6, '0')}`}
                                 required
                                 className="w-full px-4 py-3 bg-white/30 backdrop-blur-lg text-white placeholder-purple-200 rounded-xl border-2 border-white/40 focus:border-bright-yellow-400 focus:outline-none transition-all duration-300 font-medium"
                               />

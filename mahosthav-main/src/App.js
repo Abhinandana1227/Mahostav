@@ -7,7 +7,8 @@ import Home from './pages/Home';
 import Events from './pages/Events';
 import EventDetail from './pages/EventDetail';
 import Registration from './pages/Registration';
-import TeamRegistration from './pages/TeamRegistration';
+import TeamRegistrations from './pages/TeamRegistrations';
+import TeamRegistrationForm from './pages/TeamRegistrationForm';
 import Admin from './pages/Admin';
 import AdminLogin from './pages/AdminLogin';
 import ProtectedRoute from './components/ProtectedRoute';
@@ -23,7 +24,22 @@ function App() {
           <Route path="/events" element={<Events />} />
           <Route path="/events/:eventSlug" element={<EventDetail />} />
           <Route path="/registration" element={<Registration />} />
-          <Route path="/team-registration" element={<TeamRegistration />} />
+          <Route 
+            path="/team-registrations" 
+            element={
+              <ProtectedRoute>
+                <TeamRegistrations />
+              </ProtectedRoute>
+            } 
+          />
+          <Route 
+            path="/team-registration-form" 
+            element={
+              <ProtectedRoute>
+                <TeamRegistrationForm />
+              </ProtectedRoute>
+            } 
+          />
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route 
             path="/admin/dashboard" 

@@ -189,7 +189,7 @@ function Signup() {
                   onChange={handleChange}
                   type="text"
                   placeholder="Enter your full name"
-                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300"
+                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white text-gray-800 placeholder-gray-400"
                   required
                 />
               </motion.div>
@@ -209,7 +209,7 @@ function Signup() {
                   onChange={handleChange}
                   type="text"
                   placeholder="College ID Number"
-                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300"
+                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white text-gray-800 placeholder-gray-400"
                   required
                 />
               </motion.div>
@@ -266,7 +266,7 @@ function Signup() {
                     onChange={handleChange}
                     type="text"
                     placeholder="Type your college name"
-                    className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300"
+                    className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white text-gray-800 placeholder-gray-400"
                     required
                   />
                 </motion.div>
@@ -289,7 +289,7 @@ function Signup() {
                   onChange={handleChange}
                   type="tel"
                   placeholder="10-digit mobile number"
-                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300"
+                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white text-gray-800 placeholder-gray-400"
                   required
                 />
               </motion.div>
@@ -309,7 +309,7 @@ function Signup() {
                   onChange={handleChange}
                   type="email"
                   placeholder="your.email@example.com"
-                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300"
+                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white text-gray-800 placeholder-gray-400"
                   required
                 />
               </motion.div>
@@ -353,7 +353,7 @@ function Signup() {
                   value={formData.dob}
                   onChange={handleChange}
                   type="date"
-                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300"
+                  className="w-full px-4 py-3 border-2 border-purple-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-lotus-purple-500 focus:border-transparent transition-all duration-300 hover:border-purple-300 bg-white text-gray-800"
                   required
                 />
               </motion.div>
@@ -387,7 +387,7 @@ function Signup() {
                 <CheckCircle className="text-green-600 flex-shrink-0" size={24} />
                 <div>
                   <p className="text-green-800 font-semibold">Registration Successful!</p>
-                  <p className="text-green-700 text-sm">Check your email for your Mahotsav ID (MH-ID).</p>
+                  <p className="text-green-700 text-sm">Check your email for your Mahotsav ID (MHID format: MH26xxxxx).</p>
                 </div>
               </motion.div>
             )}
